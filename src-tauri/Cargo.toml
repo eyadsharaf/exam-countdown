@@ -1,0 +1,18 @@
+[package]
+name = "exam-countdown"
+version = "1.0.0"
+description = "IGCSE exam countdown"
+edition = "2021"
+
+[lib]
+name = "exam_countdown_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-store = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

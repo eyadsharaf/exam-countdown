@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@source not "../src-tauri";
+
+/* Dark, minimal design tokens. Tailwind v4 turns these into utilities
+   (bg-surface, text-fg-2, border-line, ...). */
+@theme {
+  --color-bg: #0b0b0d;
+  --color-surface: #151518;
+  --color-surface-2: #1d1d21;
+  --color-line: #27272c;
+  --color-fg: #f4f4f5;
+  --color-fg-2: #a1a1aa;
+  --color-fg-3: #87878f;
+  --color-accent: #2dd4bf;
+  --color-accent-soft: #14302c;
+  --color-accent-ink: #04211d;
+  --color-danger: #f87171;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Inter, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
